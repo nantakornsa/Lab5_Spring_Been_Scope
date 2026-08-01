@@ -12,7 +12,6 @@ public class Coffee {
     private double price;
 
     public Coffee() {
-        // required by Jackson for JSON deserialization
     }
 
     public Coffee(Long id, String name, double price) {
