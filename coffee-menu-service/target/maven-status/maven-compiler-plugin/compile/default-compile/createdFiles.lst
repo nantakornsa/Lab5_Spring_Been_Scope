@@ -1,0 +1,4 @@
+com\example\coffeemenu\CoffeeMenuApplication.class
+com\example\coffeemenu\controller\CoffeeController.class
+com\example\coffeemenu\model\Coffee.class
+com\example\coffeemenu\service\CoffeeService.class
